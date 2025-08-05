@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Two Dimension Array</title>
+  </head>
+  <body>
+    <script>
+      var cities1 = [
+        ["Ha Noi", "Sai Gon", "Da Nang"],
+        ["New York", "California", "Miami"],
+        ["Tokyo", "Nagoya", "Osaka"],
+      ];
+      console.log(cities1);
+
+      var cities2 = new Array(3);
+      for (var i = 0; i < cities2.length; i++) {
+        cities2[i] = new Array(3);
+      }
+      cities2[0][0] = "Ha Noi";
+      cities2[0][1] = "Sai Gon";
+      cities2[0][2] = "Da Nang";
+      cities2[1][0] = "New York";
+      cities2[1][1] = "California";
+      cities2[1][2] = "Miami";
+      cities2[2][0] = "Tokyo";
+      cities2[2][1] = "Nagoya";
+      cities2[2][2] = "Osaka";
+      console.log(cities2);
+    </script>
+  </body>
+</html>

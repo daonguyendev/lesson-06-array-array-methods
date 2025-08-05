@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Array Methods</title>
+  </head>
+  <body>
+    <script>
+      // length
+      var fruits = ["Apple", "Orange", "Banana", "Mango"];
+      console.log(fruits.length);
+
+      // push()
+      fruits.push("Lemon");
+      console.log(fruits);
+
+      fruits[fruits.length] = "Lemon2";
+      console.log(fruits);
+
+      //join()
+      var arr1 = [1, 2, 3];
+      console.log(arr1);
+
+      var arr2 = arr1.join();
+      console.log(arr2); // "1,2,3"
+
+      var arr3 = arr1.join(" ");
+      console.log(arr3); // "1 2 3"
+
+      var arr4 = arr1.join("");
+      console.log(arr4); // "123"
+
+      var arr5 = new Array(10);
+      var arr6 = arr5.join("-");
+      console.log(arr6);
+
+      // reverse()
+      var arr7 = [1, 2, 3];
+      arr7.reverse().join();
+      console.log(arr7);
+
+      // sort() for strings
+      var arr8 = new Array("banana", "cherry", "apple");
+      arr8.sort();
+      var arr9 = arr8.join(", ");
+      console.log(arr9);
+
+      // sort() for numbers
+      var arr10 = [33, 4, 1111, 222];
+      arr10.sort(); // sort by alphabet
+      console.log(arr10);
+      arr10.sort(function (a, b) {
+        return a - b; // increase order
+      });
+      console.log(arr10);
+      arr10.sort(function (a, b) {
+        return b - a; // decrease order
+      });
+      console.log(arr10);
+
+      // concat()
+      var arr11 = [1, 2, 3];
+      var arr12 = arr11.concat(4, 5);
+      console.log(arr12);
+      var arr13 = arr11.concat([4, 5]);
+      console.log(arr13);
+      var arr14 = arr11.concat([4, 5], [6, 7]);
+      console.log(arr14);
+      var arr15 = arr11.concat(4, [5, [6, 7]]);
+      console.log(arr15);
+
+      // pop()
+      console.log("--------------------------");
+      var stack = [];
+      stack.push(1, 2, 3); 
+      console.log(stack); // stack2: [1, 2, 3]
+
+      stack.pop(); 
+      console.log(stack); // stack: [1, 2]
+
+      stack.push(4); 
+      console.log(stack); // stack: [1, 2, 4]
+
+      stack.pop();
+      console.log(stack); // stack: [1, 2]
+
+      stack.shift();
+      console.log(stack); // stack: [2]
+
+      stack.unshift(23);
+      console.log(stack); // stack: [23, 2]
+
+      // toString()
+      var arr16 = [1,2,3];
+      var arr17 = arr16.toString();
+      console.log(arr17);
+    </script>
+  </body>
+</html>
